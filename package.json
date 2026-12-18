@@ -1,0 +1,17 @@
+{
+  "name": "dsh-pua",
+  "version": "0.1.0",
+  "description": "Android screenshots and ADB tools for DeepSeek Harness",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/hnliuzesen/dsh-pua.git"
+  },
+  "type": "module",
+  "main": "./index.mjs",
+  "files": ["index.mjs", "bundle.patch.yml"],
+  "dsh": {
+    "bundle": {
+      "patch": "./bundle.patch.yml"
+    }
+  }
+}
